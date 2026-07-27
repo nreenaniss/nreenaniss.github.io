@@ -1,283 +1,339 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nureen Anis | Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nureen Anis | System Analyst &amp; Software Engineer</title>
+<meta name="description" content="Nureen Anis Sofea — System Analyst at HeiTech Padu Berhad and final-year Software Engineering student at UKM. Portfolio of system documentation, mobile, and web projects.">
+<meta property="og:title" content="Nureen Anis | System Analyst & Software Engineer">
+<meta property="og:description" content="Final-year Software Engineering student and System Analyst, turning requirements into structured technical solutions.">
 
-    <link rel="stylesheet" href="style.css">
-
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<header>
-    <nav class="navbar">
-        <h1 class="logo">Nureen Anis</h1>
+<div class="scroll-progress" id="scrollProgress"></div>
 
-        <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
+<header class="topbar">
+  <a href="#" class="logo">Nureen Anis<span class="logo-dot">.</span></a>
+  <nav class="nav-links">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#contact" class="nav-cta">Contact</a>
+  </nav>
 </header>
 
-<!-- HERO -->
-<section class="hero">
+<main>
 
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-index mono" aria-hidden="true">00</div>
     <div class="hero-content">
-
-        <span class="hero-tag">
-            System Analyst • Software Engineering Student
-        </span>
-
-        <h2>
-            Turning Requirements into
-            Structured Digital Solutions
-        </h2>
-
-        <p class="hero-desc">
-            Final-year Software Engineering student at Universiti Kebangsaan Malaysia
-            and currently working as a System Analyst at HeiTech Padu Berhad.
-            Experienced in system analysis, software documentation, requirement
-            gathering, wireframing, database design, and application development.
-        </p>
-
-        <div class="hero-buttons">
-            <a href="#projects" class="btn-primary">
-                View Projects
-            </a>
-
-            <a href="resume/Nureen_Anis_Resume.pdf"
-               target="_blank"
-               class="btn-secondary">
-                Download Resume
-            </a>
-        </div>
-
+      <span class="eyebrow mono">System Analyst — Software Engineering Student</span>
+      <h1>Turning requirements into structured, working software.</h1>
+      <p class="hero-desc">
+        Final-year Software Engineering (Information Systems Development) student at
+        Universiti Kebangsaan Malaysia, and currently a System Analyst at HeiTech Padu Berhad —
+        writing the documentation that development teams build from, and building applications myself.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View projects</a>
+        <a href="resume/Nureen_Anis_Resume.pdf" target="_blank" class="btn btn-secondary">Download résumé</a>
+      </div>
     </div>
 
-</section>
+    <div class="flow" role="img" aria-label="My process: Analyze, Document, Build, Deliver">
+      <div class="flow-step">
+        <span class="flow-dot"></span>
+        <span class="flow-label mono">Analyze</span>
+      </div>
+      <div class="flow-step">
+        <span class="flow-dot"></span>
+        <span class="flow-label mono">Document</span>
+      </div>
+      <div class="flow-step">
+        <span class="flow-dot"></span>
+        <span class="flow-label mono">Build</span>
+      </div>
+      <div class="flow-step">
+        <span class="flow-dot"></span>
+        <span class="flow-label mono">Deliver</span>
+      </div>
+    </div>
+  </section>
 
-<!-- ABOUT -->
-<section id="about" class="section">
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="section-head">
+      <span class="section-index mono">01</span>
+      <h2>About</h2>
+    </div>
+    <div class="about-body">
+      <p>
+        I'm a final-year Software Engineering student specialising in Information Systems
+        Development, currently working as a System Analyst at HeiTech Padu Berhad in Cyberjaya.
+        My day-to-day is understanding what a system needs to do — through requirement
+        gathering, wireframing, and stakeholder discussions — and writing that down clearly
+        enough for a development team to build from.
+      </p>
+      <p>
+        I also build. I've shipped mobile and web applications using Flutter, Firebase,
+        Laravel, and MySQL, so I can speak to both sides of a spec: the one writing it,
+        and the one implementing it.
+      </p>
+    </div>
+  </section>
 
-    <h2 class="section-title">About Me</h2>
-
-    <p>
-        I am a final-year Software Engineering (Information Systems Development)
-        student at Universiti Kebangsaan Malaysia and currently working as a
-        System Analyst at HeiTech Padu Berhad.
-    </p>
-
-    <p>
-        My experience includes system analysis, requirements gathering,
-        software documentation, wireframing, database design, and
-        application development.
-    </p>
-
-    <p>
-        I enjoy translating business requirements into structured technical
-        solutions and collaborating with stakeholders and development teams
-        throughout the software development lifecycle.
-    </p>
-
-</section>
-
-<!-- SKILLS -->
-<section id="skills" class="section">
-
-    <h2 class="section-title">Skills & Tools</h2>
-
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <div class="section-head">
+      <span class="section-index mono">02</span>
+      <h2>Skills &amp; Tools</h2>
+    </div>
     <div class="skills-grid">
-
-        <div class="card">
-            <h3>Programming</h3>
-            <ul>
-                <li>PHP</li>
-                <li>Dart</li>
-                <li>Python</li>
-                <li>JavaScript</li>
-                <li>SQL</li>
-                <li>HTML & CSS</li>
-            </ul>
+      <div class="skill-group">
+        <h3 class="mono">Programming</h3>
+        <div class="chips">
+          <span>PHP</span><span>Dart</span><span>Python</span><span>JavaScript</span><span>SQL</span><span>HTML &amp; CSS</span>
         </div>
-
-        <div class="card">
-            <h3>Development</h3>
-            <ul>
-                <li>Flutter</li>
-                <li>Firebase</li>
-                <li>Laravel</li>
-                <li>Bootstrap</li>
-            </ul>
+      </div>
+      <div class="skill-group">
+        <h3 class="mono">Development</h3>
+        <div class="chips">
+          <span>Flutter</span><span>Firebase</span><span>Laravel</span><span>Bootstrap</span><span>Android Studio</span>
         </div>
-
-        <div class="card">
-            <h3>Databases</h3>
-            <ul>
-                <li>MySQL</li>
-                <li>Oracle</li>
-                <li>Firestore</li>
-                <li>DBeaver</li>
-            </ul>
+      </div>
+      <div class="skill-group">
+        <h3 class="mono">Databases</h3>
+        <div class="chips">
+          <span>MySQL</span><span>Oracle</span><span>Firestore</span><span>DBeaver</span><span>phpMyAdmin</span>
         </div>
-
-        <div class="card">
-            <h3>Design & Modelling</h3>
-            <ul>
-                <li>Figma</li>
-                <li>Draw.io</li>
-                <li>Wireframing</li>
-                <li>System Modelling</li>
-            </ul>
+      </div>
+      <div class="skill-group">
+        <h3 class="mono">Design &amp; Modelling</h3>
+        <div class="chips">
+          <span>Figma</span><span>Draw.io</span><span>Wireframing</span><span>System Modelling</span>
         </div>
-
+      </div>
     </div>
+  </section>
 
-</section>
-
-<!-- PROJECTS -->
-<section id="projects" class="section">
-
-    <h2 class="section-title">Projects</h2>
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="section-head">
+      <span class="section-index mono">03</span>
+      <h2>Projects</h2>
+    </div>
 
     <div class="project-card">
-
+      <div class="project-info">
         <h3>Panic Button UKM</h3>
-
-        <div class="project-images">
-            <img src="images/panic-button/login.jpg" alt="">
-            <img src="images/panic-button/home.jpg" alt="">
-            <img src="images/panic-button/emergency_type.jpg" alt="">
-            <img src="images/panic-button/admin_home.jpg" alt="">
-            <img src="images/panic-button/contacts.jpg" alt="">
-            <img src="images/panic-button/emergency_alerts.jpg" alt="">
-            <img src="images/panic-button/emergency_alerts2.jpg" alt="">
-            <img src="images/panic-button/emergency_guides.jpg" alt="">
-            <img src="images/panic-button/emergency_info.jpg" alt="">
-            <img src="images/panic-button/guides.jpg" alt="">
-            <img src="images/panic-button/locations.jpg" alt="">
-            <img src="images/panic-button/past_emergency.jpg" alt="">
-        </div>
-
+        <p class="project-meta mono">Final year project</p>
         <p>
-            Mobile application developed using Flutter and Firebase to allow
-            students to report emergencies and notify campus security teams.
+          A mobile application that lets students report campus emergencies quickly and
+          notify campus security in real time, with role-based access separating students
+          from security admins.
         </p>
-
-        <span class="stack">
-            Flutter • Dart • Firebase
-        </span>
-
+        <div class="stack">
+          <span>Flutter</span><span>Dart</span><span>Firebase</span>
+        </div>
+      </div>
+      <div class="filmstrip" tabindex="0" aria-label="Screenshots of Panic Button UKM, scroll to see more">
+        <button class="shot" data-index="0"><img src="images/panic-button/login.jpg" alt="Panic Button UKM login screen"></button>
+        <button class="shot" data-index="1"><img src="images/panic-button/home.jpg" alt="Panic Button UKM home screen"></button>
+        <button class="shot" data-index="2"><img src="images/panic-button/emergency_type.jpg" alt="Panic Button UKM emergency type selection screen"></button>
+        <button class="shot" data-index="3"><img src="images/panic-button/admin_home.jpg" alt="Panic Button UKM admin home dashboard"></button>
+        <button class="shot" data-index="4"><img src="images/panic-button/contacts.jpg" alt="Panic Button UKM emergency contacts screen"></button>
+        <button class="shot" data-index="5"><img src="images/panic-button/emergency_alerts.jpg" alt="Panic Button UKM emergency alerts list"></button>
+        <button class="shot" data-index="6"><img src="images/panic-button/emergency_alerts2.jpg" alt="Panic Button UKM emergency alert detail view"></button>
+        <button class="shot" data-index="7"><img src="images/panic-button/emergency_guides.jpg" alt="Panic Button UKM emergency guides screen"></button>
+        <button class="shot" data-index="8"><img src="images/panic-button/emergency_info.jpg" alt="Panic Button UKM emergency information screen"></button>
+        <button class="shot" data-index="9"><img src="images/panic-button/guides.jpg" alt="Panic Button UKM safety guides list"></button>
+        <button class="shot" data-index="10"><img src="images/panic-button/locations.jpg" alt="Panic Button UKM campus locations map"></button>
+        <button class="shot" data-index="11"><img src="images/panic-button/past_emergency.jpg" alt="Panic Button UKM past emergency reports screen"></button>
+      </div>
     </div>
 
-</section>
+    <div class="project-grid">
+      <div class="project-card compact">
+        <h3>UKM Esport Arena Booking System</h3>
+        <p class="project-meta mono">Web system</p>
+        <p>
+          A web-based booking system for reserving esport arena facilities — selecting
+          time slots and processing payments — built with a focus on straightforward,
+          user-friendly navigation.
+        </p>
+        <div class="stack">
+          <span>Laravel</span><span>phpMyAdmin</span><span>Git</span>
+        </div>
+      </div>
+      <div class="project-card compact">
+        <h3>RentRide</h3>
+        <p class="project-meta mono">Mobile app</p>
+        <p>
+          A vehicle rental app for UKM students to browse, book, and pay for vehicles,
+          backed by Firebase for real-time data, authentication, and booking management.
+        </p>
+        <div class="stack">
+          <span>Android Studio</span><span>Firebase</span>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<!-- EXPERIENCE -->
-<section id="experience" class="section">
-
-    <h2 class="section-title">Experience</h2>
-
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <div class="section-head">
+      <span class="section-index mono">04</span>
+      <h2>Experience</h2>
+    </div>
     <div class="timeline">
-
-        <div class="timeline-item">
-
-            <h3>System Analyst</h3>
-
-            <span>
-                HeiTech Padu Berhad • Feb 2026 – Present
-            </span>
-
-            <ul>
-                <li>Support end-to-end system analysis activities.</li>
-                <li>Prepare and refine technical documentation.</li>
-                <li>Collaborate with stakeholders and developers.</li>
-                <li>Review and resolve documentation feedback.</li>
-            </ul>
-
-        </div>
-
-        <div class="timeline-item">
-
-            <h3>System Analyst Intern</h3>
-
-            <span>
-                HeiTech Padu Berhad • Sept 2025 – Jan 2026
-            </span>
-
-            <ul>
-                <li>Prepared SDS and SRS documentation.</li>
-                <li>Participated in requirement clarification sessions.</li>
-                <li>Supported documentation progress tracking.</li>
-                <li>Worked closely with project teams.</li>
-            </ul>
-
-        </div>
-
+      <div class="timeline-item">
+        <p class="mono timeline-date">Feb 2026 — Present</p>
+        <h3>System Analyst</h3>
+        <p class="timeline-org">HeiTech Padu Berhad, Cyberjaya</p>
+        <ul>
+          <li>Support end-to-end system analysis activities for ongoing enhancements to a large-scale government system.</li>
+          <li>Translate stakeholder requirements into structured technical documentation for development and implementation.</li>
+          <li>Review and resolve stakeholder feedback by refining documentation for accuracy and clarity.</li>
+          <li>Collaborate with developers, analysts, and stakeholders to align on system behaviour and requirements.</li>
+        </ul>
+      </div>
+      <div class="timeline-item">
+        <p class="mono timeline-date">Sept 2025 — Jan 2026</p>
+        <h3>System Analyst Intern</h3>
+        <p class="timeline-org">HeiTech Padu Berhad, Cyberjaya</p>
+        <ul>
+          <li>Contributed to preparing and refining system documentation (SDS, SRS) aligned with project requirements.</li>
+          <li>Supported requirement clarification discussions and participated in meetings to build understanding of system needs.</li>
+          <li>Tracked documentation progress and coordinated tasks with team members to meet project deadlines.</li>
+        </ul>
+      </div>
     </div>
+  </section>
 
-</section>
-
-<!-- EDUCATION -->
-<section id="education" class="section">
-
-    <h2 class="section-title">Education</h2>
-
-    <div class="card">
-
-        <h3>
-            Universiti Kebangsaan Malaysia
-        </h3>
-
-        <p>
-            Bachelor of Software Engineering
-            (Information Systems Development)
-        </p>
-
-        <p>
-            Current CGPA: 3.33
-        </p>
-
-        <p>
-            Expected Graduation: November 2026
-        </p>
-
+  <!-- EDUCATION & LEADERSHIP -->
+  <section id="education" class="section">
+    <div class="section-head">
+      <span class="section-index mono">05</span>
+      <h2>Education &amp; Leadership</h2>
     </div>
+    <div class="edu-grid">
+      <div>
+        <h3 class="mono subhead">Education</h3>
+        <div class="edu-item">
+          <p class="mono timeline-date">Apr 2024 — Nov 2026</p>
+          <h4>Bachelor of Software Engineering (Information Systems Development), Hons.</h4>
+          <p class="project-meta">Universiti Kebangsaan Malaysia — CGPA 3.33</p>
+        </div>
+        <div class="edu-item">
+          <p class="mono timeline-date">Aug 2020 — Jun 2022</p>
+          <h4>Matriculation Programme in Science (Module 2)</h4>
+          <p class="project-meta">Kolej Matrikulasi Negeri Sembilan — CGPA 3.71</p>
+        </div>
+      </div>
+      <div>
+        <h3 class="mono subhead">Leadership &amp; Activities</h3>
+        <div class="edu-item">
+          <p class="mono timeline-date">Oct 2023 — Oct 2024</p>
+          <h4>Program Head, Intelligent Machine Club — FTSM, UKM</h4>
+          <p class="project-meta">Led the Jejak Kasih Bersama Anak Yatim programme, overseeing committee operations and coordinating with university offices.</p>
+        </div>
+        <div class="edu-item">
+          <p class="mono timeline-date">Oct 2023 — Oct 2024</p>
+          <h4>Secretary, Intelligent Machine Club — FTSM, UKM</h4>
+          <p class="project-meta">Managed meeting minutes, proposals, and correspondence for the club.</p>
+        </div>
+        <div class="edu-item">
+          <p class="mono timeline-date">Oct 2022 — Oct 2023</p>
+          <h4>Head of Multimedia, Intelligent Machine Club — FTSM, UKM</h4>
+          <p class="project-meta">Built and managed the club's social media, designing promotional materials and editing videos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-</section>
+</main>
 
 <!-- CONTACT -->
-<section id="contact" class="section">
-
-    <h2 class="section-title">Contact</h2>
-
+<footer id="contact">
+  <div class="footer-inner">
+    <span class="section-index mono footer-index">06</span>
+    <h2>Let's talk.</h2>
+    <p class="footer-desc">Open to system analyst and software engineering opportunities.</p>
     <div class="contact-links">
-
-        <a href="mailto:nreenanis@gmail.com">
-            Email
-        </a>
-
-        <a href="https://www.linkedin.com/in/nreenanis/" target="_blank">
-            LinkedIn
-        </a>
-
-        <a href="https://github.com/" target="_blank">
-            GitHub
-        </a>
-
+      <a href="mailto:nreenanis@gmail.com" class="btn btn-primary">Email me</a>
+      <a href="https://www.linkedin.com/in/nreenanis/" target="_blank" class="btn btn-secondary">LinkedIn</a>
+      <a href="https://github.com/nreenaniss" target="_blank" class="btn btn-secondary">GitHub</a>
     </div>
-
-</section>
-
-<footer>
-    © 2026 Nureen Anis
+  </div>
+  <div class="footer-bottom mono">
+    <span>NUREEN ANIS SOFEA</span>
+    <span>&copy; 2026</span>
+  </div>
 </footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close image viewer">&times;</button>
+  <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#8249;</button>
+  <img class="lightbox-img" id="lightboxImg" src="" alt="">
+  <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">&#8250;</button>
+</div>
+
+<script>
+  // Scroll progress bar
+  const progress = document.getElementById('scrollProgress');
+  window.addEventListener('scroll', () => {
+    const h = document.documentElement;
+    const scrolled = (h.scrollTop) / (h.scrollHeight - h.clientHeight) * 100;
+    progress.style.width = scrolled + '%';
+  });
+
+  // Lightbox for project screenshots
+  const shots = Array.from(document.querySelectorAll('.filmstrip .shot img'));
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  let currentIndex = 0;
+
+  function openLightbox(i) {
+    currentIndex = i;
+    lightboxImg.src = shots[i].src;
+    lightboxImg.alt = shots[i].alt;
+    lightbox.classList.add('open');
+    lightbox.setAttribute('aria-hidden', 'false');
+    document.getElementById('lightboxClose').focus();
+  }
+  function closeLightbox() {
+    lightbox.classList.remove('open');
+    lightbox.setAttribute('aria-hidden', 'true');
+  }
+  function showRelative(delta) {
+    currentIndex = (currentIndex + delta + shots.length) % shots.length;
+    lightboxImg.src = shots[currentIndex].src;
+    lightboxImg.alt = shots[currentIndex].alt;
+  }
+
+  document.querySelectorAll('.filmstrip .shot').forEach((btn, i) => {
+    btn.addEventListener('click', () => openLightbox(i));
+  });
+  document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+  document.getElementById('lightboxPrev').addEventListener('click', () => showRelative(-1));
+  document.getElementById('lightboxNext').addEventListener('click', () => showRelative(1));
+  lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+  document.addEventListener('keydown', (e) => {
+    if (!lightbox.classList.contains('open')) return;
+    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'ArrowLeft') showRelative(-1);
+    if (e.key === 'ArrowRight') showRelative(1);
+  });
+</script>
 
 </body>
 </html>
