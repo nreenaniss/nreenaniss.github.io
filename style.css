@@ -156,6 +156,11 @@ header{
     border:1px solid #e2e8f0;
     border-radius:12px;
     padding:25px;
+    margin-bottom:20px;
+}
+
+.project-card:last-child{
+    margin-bottom:0;
 }
 
 .project-images{
@@ -230,6 +235,25 @@ footer{
     color:#64748b;
 }
 
+/* Keep section titles visible below the sticky header when using the nav links */
+section{
+    scroll-margin-top:90px;
+}
+
+/* Keyboard focus, so links are usable without a mouse */
+a:focus-visible{
+    outline:2px solid #2563eb;
+    outline-offset:3px;
+}
+
+/* Sections touch the screen edges on tablets (769px to 1140px) */
+@media(min-width:769px) and (max-width:1140px){
+    .section{
+        margin-left:20px;
+        margin-right:20px;
+    }
+}
+
 @media(max-width:768px){
 
     .navbar{
@@ -240,6 +264,10 @@ footer{
     .nav-links{
         flex-wrap:wrap;
         justify-content:center;
+    }
+
+    .hero{
+        padding:60px 20px;
     }
 
     .hero h2{
